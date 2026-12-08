@@ -12,7 +12,7 @@ class TestCalc {
     }
 }
 
-public class OOP_Testing_Demo {
+public class OOP_117 {
     public static void main(String[] args) {
 
         TestCalc c = new TestCalc();
